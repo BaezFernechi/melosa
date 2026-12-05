@@ -7,7 +7,7 @@
       - Mantiene aria-expanded / aria-hidden sincronizados.
       - Escape cierra la fila abierta y devuelve el foco.
 
-   2. Cuenta regresiva de las filas bloqueadas (8 a 18):
+   2. Cuenta regresiva de las filas bloqueadas (8 a 20):
       - La fecha se configura en data-unlock de cada fila.
       - La máscara oculta toda la información hasta la fecha.
       - Al llegar la fecha, la fila se desbloquea sola, sin recargar.
@@ -207,7 +207,7 @@
   });
 
   /* ------------------------------------------------------------
-     Cuentas regresivas de las filas bloqueadas (8 a 18)
+     Cuentas regresivas de las filas bloqueadas (8 a 20)
      ------------------------------------------------------------ */
   tracks
     .filter((track) => track.dataset.unlock)
